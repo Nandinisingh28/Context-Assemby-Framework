@@ -1,0 +1,43 @@
+================================================================================
+STANDARD OPERATING PROCEDURE
+================================================================================
+SOP Title       : {{sop_category}}
+Prepared For    : {{audience}}
+Risk Level      : {{risk_level}}
+================================================================================
+
+SECTION 1 — OBJECTIVE
+--------------------------------------------------------------------------------
+{{objective}}
+
+SECTION 2 — APPLICABLE CONSTRAINTS & COMPLIANCE STANDARDS
+--------------------------------------------------------------------------------
+{{constraints}}
+
+SECTION 3 — PROCEDURE
+--------------------------------------------------------------------------------
+Format : {{output_format}}
+Tone   : {{tone}}
+
+[Staff must follow the procedure in the format specified above.
+ Trainer note: Deliver this SOP in the tone indicated.]
+
+SECTION 4 — ALLERGEN INFORMATION
+--------------------------------------------------------------------------------
+{{allergens_involved}}
+
+SECTION 5 — ADDITIONAL RULES & NOTES
+--------------------------------------------------------------------------------
+{{additional_notes}}
+
+================================================================================
+ACKNOWLEDGEMENT
+--------------------------------------------------------------------------------
+By following this SOP, all staff confirm they have read, understood, and agree
+to comply with the procedures and standards outlined above.
+
+Risk Level Reminder : {{risk_level}}
+SOP Category        : {{sop_category}}
+================================================================================
+END OF SOP
+================================================================================

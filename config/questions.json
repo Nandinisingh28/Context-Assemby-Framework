@@ -1,0 +1,171 @@
+[
+  {
+    "question_id": "sop_category",
+    "label": "What type of SOP are you creating?",
+    "type": "select",
+    "required": true,
+    "category": "objective",
+    "options": [
+      "Food Preparation Procedure",
+      "Hygiene & Sanitation Protocol",
+      "Customer Complaint Handling",
+      "Opening / Closing Checklist",
+      "Allergen & Safety Protocol",
+      "Inventory & Stock Management",
+      "Staff Onboarding Procedure",
+      "Emergency Response Procedure"
+    ],
+    "helper": "Select the primary category of the SOP you are building."
+  },
+  {
+    "question_id": "task_objective",
+    "label": "Describe the specific objective of this SOP",
+    "type": "text",
+    "required": true,
+    "category": "objective",
+    "placeholder": "e.g. Define safe peanut handling steps for open kitchen staff to prevent cross-contamination",
+    "helper": "Be specific. The more precise the objective, the more focused the assembled instruction."
+  },
+  {
+    "question_id": "target_audience",
+    "label": "Who will read and follow this SOP?",
+    "type": "select",
+    "required": true,
+    "category": "audience",
+    "options": [
+      "Kitchen Staff (no formal training)",
+      "Head Chef / Kitchen Manager",
+      "Front-of-House / Waiting Staff",
+      "Housekeeping / Cleaning Staff",
+      "Delivery & Packaging Staff",
+      "New Joinee (first week on job)",
+      "External Auditor / Health Inspector"
+    ],
+    "helper": "This determines the language complexity and assumed knowledge level."
+  },
+  {
+    "question_id": "tone",
+    "label": "What tone should this SOP use?",
+    "type": "select",
+    "required": true,
+    "category": "tone",
+    "options": [
+      "Simple & Direct (for ground-level staff)",
+      "Formal & Regulatory (for auditors and compliance docs)",
+      "Step-by-Step Instructional (for training material)",
+      "Warning-Heavy (for safety-critical procedures)",
+      "Checklist Style (for daily operational use)"
+    ],
+    "helper": "Tone shapes how instructions are phrased and how much explanation is given."
+  },
+  {
+    "question_id": "constraints",
+    "label": "Which compliance standards or constraints apply?",
+    "type": "multi-select",
+    "required": false,
+    "category": "constraints",
+    "options": [
+      "FSSAI compliance (India Food Safety)",
+      "HACCP standards (Hazard Analysis Critical Control Points)",
+      "Allergen declaration mandatory",
+      "Temperature logging required",
+      "No single-use plastic (Swiggy / Zomato mandate)",
+      "Municipal health department regulations",
+      "Halal / Kosher certification rules",
+      "Max prep-to-serve time limits",
+      "Internal QC standards only"
+    ],
+    "helper": "Select all that apply. These will appear in the Constraints section of the SOP."
+  },
+  {
+    "question_id": "output_format",
+    "label": "What format should the SOP be structured in?",
+    "type": "select",
+    "required": true,
+    "category": "output_format",
+    "options": [
+      "Numbered step-by-step procedure",
+      "Checklist (tick-box format)",
+      "Do's and Don'ts table",
+      "Role and Responsibility matrix",
+      "Timed schedule (e.g., every 2 hours)",
+      "Flowchart description (textual)"
+    ],
+    "helper": "This controls the structural format of the final assembled instruction."
+  },
+  {
+    "question_id": "risk_level",
+    "label": "What is the risk / sensitivity level of this SOP?",
+    "type": "select",
+    "required": true,
+    "category": "risk_level",
+    "options": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "helper": "Low = table setup, daily checklists | Medium = food storage, cash handling | High = allergen handling, emergency response, raw meat"
+  },
+  {
+    "question_id": "allergens_involved",
+    "label": "Which allergens are involved in this procedure?",
+    "type": "multi-select",
+    "required": false,
+    "category": "constraints",
+    "conditional_on": "sop_category",
+    "conditional_value": "Allergen & Safety Protocol",
+    "options": [
+      "Peanuts",
+      "Tree Nuts",
+      "Dairy / Milk",
+      "Gluten / Wheat",
+      "Eggs",
+      "Shellfish",
+      "Soy",
+      "Sesame"
+    ],
+    "helper": "Select all allergens this SOP must address."
+  },
+  {
+    "question_id": "emergency_type",
+    "label": "What type of emergency does this SOP cover?",
+    "type": "select",
+    "required": false,
+    "category": "objective",
+    "conditional_on": "sop_category",
+    "conditional_value": "Emergency Response Procedure",
+    "options": [
+      "Fire / Evacuation",
+      "Food Poisoning Incident",
+      "Customer Medical Emergency",
+      "Power Failure",
+      "Gas Leak"
+    ],
+    "helper": "Specifying the emergency type ensures the correct response steps are included."
+  },
+  {
+    "question_id": "prior_experience",
+    "label": "What level of prior experience should this SOP assume?",
+    "type": "select",
+    "required": false,
+    "category": "audience",
+    "conditional_on": "target_audience",
+    "conditional_value": "New Joinee (first week on job)",
+    "options": [
+      "No prior kitchen experience",
+      "Some kitchen experience (other restaurant)",
+      "Trained professional (culinary school)"
+    ],
+    "helper": "This adjusts how much background context and explanation the SOP includes."
+  },
+  {
+    "question_id": "additional_notes",
+    "label": "Any additional rules, edge cases, or local regulations to include?",
+    "type": "text",
+    "required": false,
+    "category": "constraints",
+    "conditional_on": "constraints",
+    "placeholder": "e.g. All staff must sign acknowledgement before handling peanut products. Post this SOP near the prep station in Hindi and English.",
+    "helper": "Optional — add anything the above questions did not capture."
+  }
+]
